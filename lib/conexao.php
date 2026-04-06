@@ -5,6 +5,7 @@ $user = "root";
 $pass = "dev";
 $bd = "escola_metal";
 
+
 $mysqli = new mysqli($host, $user, $pass, $bd);
 
 if ($mysqli->connect_errno) {
