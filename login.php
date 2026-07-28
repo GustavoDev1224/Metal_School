@@ -11,6 +11,7 @@ if (isset($_POST['email']) || isset($_POST['senha'])) {
     $sql_query = $mysqli->query("SELECT * FROM usuarios WHERE email = '$email'") or die($mysqli->error);
     $usuario = $sql_query->fetch_assoc();
 
+
     if (password_verify($senha, $usuario['senha'])) {
         if (!isset($_SESSION))
             session_start();
